@@ -1,16 +1,31 @@
-## Hi there 👋
+# Himel Shipu
 
-<!--
-**himelshipu/himelshipu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Senior Software Engineer from Dhaka, Bangladesh, currently Senior Software Developer at Daily Samakal. I build news portals, online stores, ERP systems and REST APIs, mainly with Laravel.
 
-Here are some ideas to get you started:
+**Website:** [himelshipu.com](https://himelshipu.com/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+Laravel · Livewire · PHP · Vue.js · Nuxt.js · Alpine.js · Tailwind CSS · Bootstrap · MySQL · Redis · REST APIs · Git
+
+## Selected projects
+
+- **Dainik Amader Shomoy**: news portal and admin system (Laravel, Nuxt.js)
+- **The Business Post**: business news platform (Laravel, Livewire, Nuxt.js)
+- **Rockies**: influencer hiring platform (Laravel, Vue.js)
+- **VISER ERP**: modular ERP system (Laravel, Livewire, Vue.js)
+
+More on my [projects page](https://himelshipu.com/projects).
+
+## Free tools I built
+
+[CV Maker](https://himelshipu.com/tools/cv-maker) · [Marriage Biodata Maker](https://himelshipu.com/tools/marriage-biodata) · [JSON Formatter](https://himelshipu.com/tools/json-formatter) · [QR Code Generator](https://himelshipu.com/tools/qr-code-generator) · [Word Counter](https://himelshipu.com/tools/word-counter) · [All tools](https://himelshipu.com/tools)
+
+## Writing
+
+- [Tech blog](https://himelshipu.com/blogs)
+- [Literature](https://himelshipu.com/literature): my own writing
+
+## Work with me
+
+I take on news portal, e-commerce, ERP and custom web application projects. See [services](https://himelshipu.com/services) or [get in touch](https://himelshipu.com/contact).
