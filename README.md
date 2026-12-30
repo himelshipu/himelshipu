@@ -33,4 +33,4 @@ I take on news portal, e-commerce, ERP and custom web application projects. See 
 
 ## Find me
 
-[X (@HimeShipu)](https://x.com/HimeShipu) · [LinkedIn](https://www.linkedin.com/in/shipu-himel/) · [Stack Overflow](https://stackoverflow.com/users/8112900/himel-shipu) · [dev.to](https://dev.to/maksudur_rahman_himel) · [Behance](https://www.behance.net/himel_shipu) · [Pinterest](https://www.pinterest.com/himelshipu/)
+[X (@HimeShipu)](https://x.com/HimeShipu) · [LinkedIn](https://www.linkedin.com/in/shipu-himel/) · [Stack Overflow](https://stackoverflow.com/users/8112900/himel-shipu) · [dev.to](https://dev.to/himel_shipu) · [Behance](https://www.behance.net/himel_shipu) · [Pinterest](https://www.pinterest.com/himelshipu/)
